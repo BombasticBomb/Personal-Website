@@ -37,70 +37,94 @@ function Projects() {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
 
-                        {/* Programming Languages */}
+                        {/* Aerospace & AI Research */}
                         <div>
                             <h3 className="text-2xl font-bold text-blue-300 mb-4">
-                                Programming Languages
+                                Aerospace & AI Research
                             </h3>
 
                             <ul className="space-y-2 text-lg text-slate-300">
                                 <li>
                                     <span className="text-slate-100 font-medium">
-                                        Python:
+                                        Libraries:
                                     </span>{" "}
-                                    PyTorch, OpenCV, Ursina, Pandas
+                                    satkit, pymsis, basilisk, sb3
                                 </li>
 
                                 <li>
                                     <span className="text-slate-100 font-medium">
-                                        Arduino-C++:
+                                        Modeling:
                                     </span>{" "}
-                                    Arduino, ESP32, ESP8266
-                                </li>
-
-                                <li>
-                                    <span className="text-slate-100 font-medium">
-                                        Web Development:
-                                    </span>{" "}
-                                    HTML, CSS, ReactJS
-                                </li>
-
-                                <li>
-                                    <span className="text-slate-100 font-medium">
-                                        Java:
-                                    </span>{" "}
-                                    FTC Robotics
+                                    RK4 numerical analysis, atmospheric lookup, GAT reinforcement learning
                                 </li>
                             </ul>
                         </div>
 
-                        {/* Other Skills */}
+                        {/* Scientific Computing & Math */}
                         <div>
                             <h3 className="text-2xl font-bold text-blue-300 mb-4">
-                                Other Skills
+                                Scientific Computing & Math
                             </h3>
 
                             <ul className="space-y-2 text-lg text-slate-300">
                                 <li>
                                     <span className="text-slate-100 font-medium">
-                                        CAD:
+                                        Methods:
                                     </span>{" "}
-                                    Fusion 360, TinkerCAD
+                                    Polynomial root finding, differential equations, PyTorch tensors
                                 </li>
 
                                 <li>
                                     <span className="text-slate-100 font-medium">
-                                        PCB Design:
+                                        Stack:
                                     </span>{" "}
-                                    KiCad
+                                    Python, PyTorch, OpenCV, Pandas
+                                </li>
+                            </ul>
+                        </div>
+
+                        {/* Robotics & FTC Leadership */}
+                        <div>
+                            <h3 className="text-2xl font-bold text-blue-300 mb-4">
+                                Robotics & FTC Leadership
+                            </h3>
+
+                            <ul className="space-y-2 text-lg text-slate-300">
+                                <li>
+                                    <span className="text-slate-100 font-medium">
+                                        FTC Team 14254 Lead Coder:
+                                    </span>{" "}
+                                    Java autonomous architecture, Pedro Pathing, and FTC CAD
                                 </li>
 
                                 <li>
                                     <span className="text-slate-100 font-medium">
-                                        Linux:
+                                        Embedded:
                                     </span>{" "}
-                                    Proficient with Linux terminals,
-                                    filesystems, and multiple distributions
+                                    Arduino-C++, ESP32/ESP8266, MPU9250, BMP280
+                                </li>
+                            </ul>
+                        </div>
+
+                        {/* Tools & Research Focus */}
+                        <div>
+                            <h3 className="text-2xl font-bold text-blue-300 mb-4">
+                                Tools & Research Focus
+                            </h3>
+
+                            <ul className="space-y-2 text-lg text-slate-300">
+                                <li>
+                                    <span className="text-slate-100 font-medium">
+                                        Hardware:
+                                    </span>{" "}
+                                    Fusion 360, KiCad, Linux terminal
+                                </li>
+
+                                <li>
+                                    <span className="text-slate-100 font-medium">
+                                        Focus:
+                                    </span>{" "}
+                                    Astronomy, astrophysics, and orbital dynamics research.
                                 </li>
                             </ul>
                         </div>
@@ -115,37 +139,27 @@ function Projects() {
                     Projects
                 </h2>
                 <ProjectCard
-                    title="Science Fair 10th: A Novel Graph Attention Network-Based Reinforcement Learning Approach for Spatially Aware Space Debris Detection and Collision Avoidance Using ESP32 Edge Hardware (Ongoing)"
-                    description="The ESA has reported since the 1950s the number of particles in Low Earth Orbit (LEO) has drasticlly increased, and today the number of trackable particles 
-                    exceeds 30,000. Of those, only around 11,000 are actual working satellties. This greatly increases the risk of collisions, and my research attempts to solve this. I am developing a custom
-                    RK4 integrator with an atmosphere lookup model from NRMLSIS-2.1 in a PyTorch accelerated physics simuation
-                    to train a reinforcement learning Graph Attention Neural Network. The network shoud be able to run on
-                    edge hardware and the theoretical weights are calculated to be just over 10 KB."
+                    title="Science Fair 10th: Spatially Aware Space Debris Collision Avoidance Using ESP32 Edge Hardware (Ongoing)"
+                    description="Developing a PyTorch-accelerated physics simulation featuring a custom RK4 integrator and NRLMSIS atmosphere lookup to train a Graph Attention Network (GAT) for orbital debris collision avoidance. Designed to deploy on ESP32 edge hardware with model weights under 10 KB."
                     github="https://github.com/BombasticBomb/leo-ml-satellite-simulation"
                     image1={scifair10th2}
                     image2={scifair10th2}
                     imageOnRight={true}
                     repo={true}
-
                 />
 
                 <ProjectCard
                     title="Custom Flight Controller Quadcopter (Ongoing)"
-                    description="This is my Hack Club project to build a drone from scratch. The drone will have a custom flight controller built with Arduino and an MPU9250 sensor along with the BMP280 sensor for altitude, and it'll have custom PID tuning and stabilization. It'll also have a custom video transmission system made from a Raspberry Pi and USB Camera."
+                    description="Building a custom drone from scratch using Arduino, MPU9250, and BMP280 sensors with custom PID stabilization. Features a video transmission system powered by a Raspberry Pi and USB camera."
                     github="https://github.com/BombasticBomb/Custom-Flight-Controller-Quadcopter-With-RaspberryPI-Cam"
                     image1={drone1}
                     image2={drone2}
                     imageOnRight={false}
                     repo={true}
-
                 />
                 <ProjectCard
                     title="Ender 3 Pro Restoration"
-                    description="When me and my family just moved to the United States in 2023, my dad was already here, having moved a year earlier. My dad, before
-                    we arrived, found a broken 3D printer near the trash, which he brought home thinking maybe I could fix it. After we came, he showed me the 3D printer,
-                    which I surprisingly found the main mechanism to be working. The only thing that wasn't working was the extruder system, which was badly broken.
-                    However, after a few months of research and work, I managed to fix the 3D printer, and it has since aided me in many of my projects, including prototyping
-                    for the drone and the pillars in the Europa Rover."
+                    description="Restored a discarded Ender 3 Pro with a broken extruder system. After months of repair, it now serves as a reliable prototyping tool for drone components and rover parts."
                     github="#"
                     image1={ender3pro1}
                     image2={ender3pro2}
@@ -154,11 +168,7 @@ function Projects() {
                 />
                 <ProjectCard
                     title="Arduino Bluetooth Car (Obstacle Detection + Solar Power)"
-                    description="This project of mine is an extension of the basic Arduino Bluetooth Car found on YouTube tutorials, and I used that project as my base
-                    and expanded it to add various capabilities and improvements to the robot. This was my first Arduino robot project, so it is a little simple in code and design.
-                    Firstly, I added obstacle detection capabilites in the front by using a 20KHZ Ultrasonic sensor in the front, which could detect objects up to 15-30 cm, allowing it
-                    to stop before crashing into the wall. Then, I also added a solar power bank on the top to add extended range and for it to be able to charge in the sun. Both
-                    of these projects were presented at my middle school science fairs. The robot was controlled with the Android Arduino Bluetooth Controller App."
+                    description="Expanded a basic Bluetooth RC car by adding a 20kHz ultrasonic sensor for obstacle detection and an onboard solar power bank. Presented at middle school science fairs."
                     github="#"
                     image1={arduinocar1}
                     image2={arduinocar2}
@@ -167,9 +177,7 @@ function Projects() {
                 />
                 <ProjectCard
                     title="Arduino Boat (Bluetooth Controlled)"
-                    description="Modified from the Arduino Bluetooth Controlled Car project, I used a small lunchbox and added 2 3D printed cubes at the bottom, using my
-                    Ender 3 Pro, to mount the 2 DC motors. Then, I used 2 mini yellow drone propellers, as that's what I had in hand, and mounted it on the DC motors. Modifying
-                    the Arduino car code to use 2 motors instead of 4 according to the boat logic allowed me to use the boat with the same app, and it was a fun experience."
+                    description="Modified the Bluetooth car design into a watercraft using a lunchbox hull, 3D printed motor mounts, and mini drone propellers, controlled via the same Android app."
                     github="#"
                     image1={arduinoboat1}
                     image2={arduinoboat2}
@@ -178,18 +186,13 @@ function Projects() {
                 />
                 <ProjectCard
                     title="NodeMCU ESP8266 Weather Station"
-                    description="After my weather station was giving me data about how the temperature outside was 79F, I went outside and got instantly sun-burned
-                    by a 105F (estimated) sun. That is when I decided I wanted to make my own Weather Station outside my house running 24/7 that'll give me live data
-                    about the air outside my house, wherever I am in the world. I used a NodeMCU ESP8266 thanks to its wifi capabilities, and after making the web dashboard
-                    that run on localhost, I could access it from the Raspberry PI, and through Raspberry PI's rustdesk capabilities, I could access the data from anywhere in the
-                    world!"
+                    description="Built a 24/7 solar/temperature monitoring weather station using an ESP8266. Integrated with a local web dashboard and accessed globally via a Raspberry Pi running RustDesk."
                     github="#"
                     image1={weatherstation1}
                     image2={weatherstation2}
                     imageOnRight={false}
                     repo={false}
                 />
-                
             </div>
         </>
     );
