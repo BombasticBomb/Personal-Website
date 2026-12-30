@@ -9,6 +9,7 @@ import arduinoboat1 from "./assets/arduinoboat1.jpeg";
 import arduinoboat2 from "./assets/arduinoboat2.jpeg";
 import weatherstation1 from "./assets/weatherstation1.jpeg";
 import weatherstation2 from "./assets/weatherstation2.jpeg";
+import scifair10th1 from "./assets/scifair10th1.jpeg";
 import scifair10th2 from "./assets/scifair10th2.png";
 
 function Projects() {
@@ -140,9 +141,9 @@ function Projects() {
                 </h2>
                 <ProjectCard
                     title="Science Fair 10th: Spatially Aware Space Debris Collision Avoidance Using ESP32 Edge Hardware (Ongoing)"
-                    description="Developing a PyTorch-accelerated physics simulation featuring a custom RK4 integrator and NRLMSIS atmosphere lookup to train a Graph Attention Network (GAT) for orbital debris collision avoidance. Designed to deploy on ESP32 edge hardware with model weights under 10 KB."
+                    description="Developing a PyTorch-accelerated physics simulation featuring a custom RK4 integrator and a NRLMSIS-2.1 atmosphere lookup model to train a Graph Attention Network (GAT) for orbital debris collision avoidance. Designed to deploy on ESP32 edge hardware with model weights under 10 KB."
                     github="https://github.com/BombasticBomb/leo-ml-satellite-simulation"
-                    image1={scifair10th2}
+                    image1={scifair10th1}
                     image2={scifair10th2}
                     imageOnRight={true}
                     repo={true}
