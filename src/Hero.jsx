@@ -39,11 +39,11 @@ function Hero() {
                     </h1>
 
                     <p className="mt-6 text-lg leading-relaxed text-slate-300">
-                        I'm a high school student, developer, and FTC robotics lead coder passionate about building sophisticated systems at the intersection of software and physical hardware. Whether it's architecting custom autonomous navigation, designing PCBs, or restoring hardware from scratch, I love combining sensors, motors, and low-level code to bring complex mechanical ideas to life.
+                        I'm a high school student and developer building hardware and software systems, combining sensors, low-level code, and robotics. My research centers on scientific computing, orbital mechanics, and computational astronomy & astrophysics—focusing on machine learning, GPU acceleration for space debris collision avoidance, and embedded memory optimization.
                     </p>
 
                     <p className="mt-4 text-lg leading-relaxed text-slate-300">
-                        My research centers on scientific computing, orbital mechanics, and computational astronomy & astrophysics. I am actively focused on leveraging machine learning, GPU acceleration, and numerical analysis for space debris collision avoidance, alongside memory optimization for resource-constrained edge hardware.
+                        Explore the website to check out my work, and feel free to contact me for anything!
                     </p>
                 </div>
 
