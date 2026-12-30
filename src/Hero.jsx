@@ -1,5 +1,5 @@
-import './index.css'
-import profilePic from './assets/hero.jpg'
+import './index.css';
+import profilePic from './assets/hero.jpg';
 
 function Hero() {
     return (<>
@@ -38,19 +38,12 @@ function Hero() {
                         I am Ahmad Farzad Taquee
                     </h1>
 
-                    <p className="mt-6 text-lg leading-relaxed text-white-300">
-                        I'm a high school student and developer building things
-                        related to software, hardware engineering, and
-                        computer-aided design. I love making things with complex mechanical designs and low-level programming
-                        that combines sensors, motors, and interactive UI. I am excited to explore more about this topics in high school
-                        and in the projects I do in the future.
+                    <p className="mt-6 text-lg leading-relaxed text-slate-300">
+                        I'm a high school student, developer, and FTC robotics lead coder passionate about building sophisticated systems at the intersection of software and physical hardware. Whether it's architecting custom autonomous navigation, designing PCBs, or restoring hardware from scratch, I love combining sensors, motors, and low-level code to bring complex mechanical ideas to life.
                     </p>
 
-                    <p className="mt-4 text-lg leading-relaxed text-white-300">
-                        My research interest primarily focuses on astronomical aerodynamics and orbital mechanics, particularly
-                        trajectory optimization for deep-space probes as well as extra-terrestrial flight. I am also interested the integration
-                        of machine learning models for autonomous surface rovers as well as satellites in the atmospheres of other planets in the 
-                        solar system.
+                    <p className="mt-4 text-lg leading-relaxed text-slate-300">
+                        My research centers on scientific computing, orbital mechanics, and computational astronomy & astrophysics. I am actively focused on leveraging machine learning, GPU acceleration, and numerical analysis for space debris collision avoidance, alongside memory optimization for resource-constrained edge hardware.
                     </p>
                 </div>
 
@@ -84,4 +77,4 @@ function Hero() {
     </>);
 }
 
-export default Hero
+export default Hero;
