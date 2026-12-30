@@ -9,6 +9,7 @@ import arduinoboat1 from "./assets/arduinoboat1.jpeg";
 import arduinoboat2 from "./assets/arduinoboat2.jpeg";
 import weatherstation1 from "./assets/weatherstation1.jpeg";
 import weatherstation2 from "./assets/weatherstation2.jpeg";
+import scifair10th2 from "./assets/scifair10th2.png";
 
 function Projects() {
     return (
@@ -113,6 +114,20 @@ function Projects() {
                 <h2 className="text-4xl font-bold text-slate-100 text-center mb-10">
                     Projects
                 </h2>
+                <ProjectCard
+                    title="Science Fair 10th: A Novel Graph Attention Network-Based Reinforcement Learning Approach for Spatially Aware Space Debris Detection and Collision Avoidance Using ESP32 Edge Hardware (Ongoing)"
+                    description="The ESA has reported since the 1950s the number of particles in Low Earth Orbit (LEO) has drasticlly increased, and today the number of trackable particles 
+                    exceeds 30,000. Of those, only around 11,000 are actual working satellties. This greatly increases the risk of collisions, and my research attempts to solve this. I am developing a custom
+                    RK4 integrator with an atmosphere lookup model from NRMLSIS-2.1 in a PyTorch accelerated physics simuation
+                    to train a reinforcement learning Graph Attention Neural Network. The network shoud be able to run on
+                    edge hardware and the theoretical weights are calculated to be just over 10 KB."
+                    github="https://github.com/BombasticBomb/leo-ml-satellite-simulation"
+                    image1={scifair10th2}
+                    image2={scifair10th2}
+                    imageOnRight={true}
+                    repo={true}
+
+                />
 
                 <ProjectCard
                     title="Custom Flight Controller Quadcopter (Ongoing)"
