@@ -1,3 +1,6 @@
+## Deployment: Vercel + Namechea Domain
+Link: https://portfoliowebsite.bombasticbomb.com/
+
 ## Inspiration
 This project is as a way for me to showcase my engineering and hardware projects. I used my own custom styling and added a galaxy background to show my interest and set an astronomical theme, and it has all my projects, information about my schoolwork, and hopefully in the future more projects and things I make that I want to showcase.
 
