@@ -1,4 +1,4 @@
-## Deployment: Vercel + Namechea Domain
+## Deployment: Vercel + Namecheap Domain
 Link: https://portfoliowebsite.bombasticbomb.com/
 
 ## Inspiration
